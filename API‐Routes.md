@@ -41,7 +41,7 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Cart
 
-* A logged in user can add a product to their cart 
+* A logged in user can add and remove a product from their cart.
 
 ## Likes
 
