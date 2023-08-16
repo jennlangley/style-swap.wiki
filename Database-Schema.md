@@ -1,1 +1,1 @@
-<img width="846" alt="depop-schema" src="https://github.com/jennlangley/depop-clone/assets/106412948/e7551576-8ff8-4743-9ea6-75860828537d">
+<img width="1040" alt="depop-schema" src="https://github.com/jennlangley/depop-clone/assets/106412948/5ab771ca-6302-4540-9455-1f7a50f3ad34">
