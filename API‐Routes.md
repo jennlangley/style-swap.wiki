@@ -43,6 +43,10 @@ This web app uses the following API routes to dynamically update the page to cre
 
 * A user can add products to as well as remove products from their cart.
 
+  * `POST /api/cart/:productId`
+* A logged in user may delete a product they have previously added to their cart.
+  * `POST /api/cart/:productId`
+
 ## Follows
 
 * A logged in user can follow another user.
@@ -51,14 +55,4 @@ This web app uses the following API routes to dynamically update the page to cre
 
 * A logged in user can unfollow another user.
   * `DELETE /api/follows/followedId`
-
-## Likes
-
-* A logged in user can like a product to save it for later, and display it on their profile.
-
-  * `POST /api/likes/:productId`
-
-* A logged in user can unlike a product to remove it form their saved products, and remove it from their profile.
-
-  * `DELETE /api/likes/:productId`
 
