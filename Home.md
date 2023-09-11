@@ -1,1 +1,1 @@
-Welcome to the Depop wiki!
+Welcome to the Style Swap wiki!
