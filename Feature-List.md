@@ -1,6 +1,6 @@
 # MVP List
 
-[Name pending], a Depop clone, is a website for users to sell clothing and other products, purchase products from other sellers, and curate their shops.
+Style Swap, inspired by Depop, is a website for users to sell products, purchase products from other sellers, and curate their shops.
 
 ## 1. New account creation, log in, log out, and guest/demo login
 
@@ -29,13 +29,15 @@
 * All users can remove items from their cart.
 * Logged in users can make a purchase and have the product added to their order history.
 
-## 5. Follows
+## 5. Search
 
-* Logged in users can follow other users.
-* Logged in users can unfollow other users.
-* All users can view the following and follower list on a users's profile.
+* All users can search for products in the search bar.
 
 ## 6. Bonus Features
-
-* Users can search for specific products.
-* Users can message other users about their products.
+* Follows
+  - Users can follow other users.
+  - Logged in users can follow other users.
+  - Logged in users can unfollow other users.
+  - All users can view the following and follower list on a users's profile.
+* Messaging
+  - Logged in users can message other users about their products.
